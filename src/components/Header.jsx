@@ -27,9 +27,3 @@ export default function Header() {
         </>
     );
 }
-
-    //   <nav>
-    //     <NavLink to="/">Home</NavLink>
-    //     <NavLink to="/lesson">Start Lessons</NavLink>
-    //     <NavLink to="/translator">Translator</NavLink>
-    //   </nav>

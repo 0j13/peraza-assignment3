@@ -54,12 +54,13 @@ a {
 
 button {
   border: none;
+  cursor: pointer;
 }
 
 /* Home.jsx */
 /* Title.jsx */
 .title {
-  padding: 2rem;
+  padding: 5rem 2rem;
 
 }
 
@@ -118,6 +119,7 @@ button {
 /* Cards.jsx */
 .cards {
   padding: 1.5rem 2rem 1.5rem 2rem;
+  margin-bottom: 2rem;
 }
 
 .cards .grid {
@@ -143,6 +145,10 @@ button {
   background-color: var(--secondary);
   color: var(--white);
 }
+
+
+
+
 
 
 /* Header.jsx */
@@ -206,6 +212,12 @@ header a:hover {
 }
 
 
+
+
+
+
+
+
 /* Footer.jsx */
 footer {
   background-color: var(--bg);
@@ -244,8 +256,6 @@ footer a:hover {
 
 .q-2 {
   margin: 2rem;
-  /* display: grid; */
-
 }
 
 .lesson p {
@@ -270,7 +280,7 @@ footer a:hover {
    
 
     justify-content: center;
-    align-content: flex-start; */
+    align-content: flex-start;
 
     padding-bottom: 5rem;
 }
@@ -290,7 +300,7 @@ footer a:hover {
 
 .words button.word.selected {
   background: var(--secondary);
-  color: var(--white)
+  color: var(--white);
 }
 
 .words img {
@@ -343,7 +353,7 @@ footer a:hover {
 
   border-radius: 5rem;
 
-  margin: 1rem 2rem 5rem 2rem;
+  margin: 3rem 2rem 5rem 2rem;
 }
 
 .submit button:hover {
@@ -355,7 +365,10 @@ footer a:hover {
   display: flex;
   align-items: center;
   justify-content: center;
+
 }
+
+
 /* Progress.jsx */
 
 

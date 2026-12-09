@@ -31,7 +31,7 @@ export default function Sentences() {
                 </div>
             </section>
             <section className='submit'>
-                <button type='button'>Submit</button>
+                <button type='button' src='#'>Submit</button>
             </section>
         </div>
     );
