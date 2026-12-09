@@ -1,4 +1,241 @@
+/* All */
 :root {
+  --white: #f1e0d9; 
+  --brown-light: #4d2d1f;
+  --brown-dark: #1c0a03;
+  --bg: #381100;
+  --primary: #C56BDB;
+  --primary-light: #DEACEB;
+  --primary-dark: #9135A7;
+  --secondary: #DCC259;
+  --secondary-light: #EBD98F;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  line-height: auto;
+
+  color: var(--white);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: 2.375rem;
+  line-height: 2.5rem;
+  color: var(--title)
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+
+}
+
+p {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+img {
+  border-radius: .5rem;
+  width: 15rem;
+  height: auto;
+}
+
+.title {
+  padding: 2rem;
+
+}
+
+.title h3 {
+  color: var(--primary-light);
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  border: none;
+}
+
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.language {
+  color: var(--bg);
+  background: var(--secondary);
+
+  padding: 1.25rem 2rem 2rem 2rem;
+}
+
+.language section:first-of-type {
+  padding-bottom: 1rem;
+}
+
+.grid button.language {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 100%;
+  padding: .2rem 1.25rem;
+
+  background-color: var(--white);
+
+  border-radius: 5rem;
+}
+
+.grid button.language img {
+  width: 50px;
+  height: auto;
+
+  border-radius: 5rem;
+}
+
+.grid button.language.selected {
+  background: var(--primary);
+  color: var(--white)
+}
+
+
+
+
+
+
+.cards {
+  padding: 1.5rem 2rem 1.5rem 2rem;
+}
+
+.cards .grid {
+  background-color: var(--white);
+  color: var(--bg);
+
+  border-radius: 6px;
+
+  padding: .15rem .75rem .15rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.cards .unavailable {
+  background-color: var(--brown-light);
+  color: var(--brown-dark);
+}
+
+.cards h2 {
+  margin-bottom: 2rem;
+}
+
+.cards a :hover {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+
+
+
+
+header {
+  background-color: var(--primary);
+  color: var(--bg);
+
+  border-radius: 0px 0px 2rem 2rem;
+  margin: 0rem 25px;
+
+  /* padding:  */
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+}
+
+.button a:last-of-type {
+  background-color: var(--white);
+  padding: .5rem 2rem;
+
+  border-radius: 25rem 0rem;
+}
+.button a:last-of-type:hover {
+  background-color: var(--bg);
+  padding: .5rem 2rem;
+
+  border-radius: 25rem 0rem;
+}
+
+header a {
+  color: var(--bg);
+}
+
+header a:hover {
+  color: var(--primary);
+}
+
+
+
+
+footer {
+  background-color: var(--bg);
+
+  text-align: center;
+  padding: 1rem 2rem;
+}
+
+footer a {
+  color: var(--white);
+  /* font-size: 1rem; */
+
+}
+
+footer p {
+  font-size: .75rem;
+
+}
+
+footer section {
+  line-height: .5rem;
+  /* font-size: 2rem; */
+}
+
+/* footer {
+  font-size: .85rem;
+} */
+
+/* header div:first-of-type {
+  display: flex; */
+  /* flex-direction: row; */
+
+  /* align-items: center;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+} */
+
+/* header div:last-of-type {
+  display: flex;
+  gap: 1rem;
+} */
+
+/* :root {
   --text: #6b6375;
   --text-h: #08060d;
   --bg: #fff;
@@ -108,4 +345,4 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
-}
+} */
