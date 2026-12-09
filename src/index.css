@@ -263,21 +263,16 @@ footer a:hover {
 }
 
 .words {
-display: grid;
-    grid-template-columns: auto auto;
     gap: 0.75rem;
 
-    /* width: 100%; */
+    display: flex;
+    flex-wrap: wrap;
+   
+
     justify-content: center;
-    justify-items: start;
-
-    width: 100%;
-
+    align-content: flex-start; */
 
     padding-bottom: 5rem;
-    /* height: 10rem; */
-
-
 }
 
 
@@ -285,8 +280,10 @@ display: grid;
   background: var(--white);
   color: var(--bg);
 
+  flex: 1 0 40%;
+
   height: 11rem;
-  width: 10rem;
+  width: 100%;
 
   border-radius: 6px;
 }
@@ -312,17 +309,16 @@ display: grid;
 
   justify-content: center;
   align-content: flex-start;
-  
-  gap: 1rem;
 
-  padding-bottom: 5rem;
+  gap: 1rem;
 }
 
 .sentences button.sentence {
   background: var(--white);
   color: var(--bg);
 
-  width: 20rem;
+  /* width: 20rem; */
+  width: 100%;
   height: 3rem;
 
   align-items: center;
@@ -335,9 +331,31 @@ display: grid;
   color: var(--white)
 }
 
+.submit button{
+  background-color: var(--primary);
+  color: var(--bg);
 
+  font-size: 1rem;
+  height: 3rem;
+  width: 100%;
 
+  border: none;
 
+  border-radius: 5rem;
+
+  margin: 1rem 2rem 5rem 2rem;
+}
+
+.submit button:hover {
+  background-color: var(--primary-dark);
+  color: var(--white)
+}
+
+.submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 /* Progress.jsx */
 
 

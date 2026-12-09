@@ -30,6 +30,9 @@ export default function Sentences() {
                     ))}
                 </div>
             </section>
+            <section className='submit'>
+                <button type='button'>Submit</button>
+            </section>
         </div>
     );
 }
