@@ -4,12 +4,12 @@ export default function Footer() {
     return (
         <>
             <footer>
-                <NavLink to="/" class='link'><h1>Lingo</h1></NavLink>
+                <NavLink to="/" class='link'><h1>Talkie</h1></NavLink>
                 <section>
-                    <NavLink to="/lesson" class='link'><p>Start Lessons</p></NavLink>
-                    <NavLink to="/translator" class='box'><p>Translator</p></NavLink>
+                    <NavLink to="/lesson" class='link'><h3>Start Lessons</h3></NavLink>
+                    <NavLink to="/translator" class='box'><h3>Translator</h3></NavLink>
                 </section>
-                <p>©2026 Lingo. All rights reserved.</p>
+                <p>©2026 Talkie. All rights reserved.</p>
             </footer>
         </>
     );

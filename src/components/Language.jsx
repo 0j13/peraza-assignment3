@@ -15,10 +15,10 @@ export default function Language() {
 
     return (
         <div className='language'>
-            <section>
+            <sectilon>
                 <h2>Choose a language</h2>
                 <p>Select a language to start learning</p>
-            </section>
+            </sectilon>
 
             <section className='grid'>
                 {languages.map((language) => (
@@ -31,7 +31,7 @@ export default function Language() {
 
                         <img src={language.image} alt={`${language.title} flag`} />
                         <p>{language.text}</p>
-                        
+
                     </button>
                 ))}
             </section>

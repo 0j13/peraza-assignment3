@@ -6,11 +6,6 @@ import Translator from './pages/Translator.jsx';
 function App() {
   return (
     <>
-      {/* <nav>
-        <NavLink to="/">Home</NavLink>
-        <NavLink to="/lesson">Start Lessons</NavLink>
-        <NavLink to="/translator">Translator</NavLink>
-      </nav> */}
       <main>
         <Routes>
           <Route path="/" element={<Home />} />
