@@ -25,7 +25,6 @@
 body {
   margin: 0;
   padding: 0;
-  background-color: var();
 }
 
 h1 {
@@ -161,7 +160,7 @@ header {
   margin: 0rem 25px;
 }
 
-.nav {
+.menu {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -416,18 +415,129 @@ textarea {
 /* Medium Screen */
 @media screen and (min-width: 768px) and (max-width: 1023px) {
 
-  .nav button {
-    display: none;
-  }
 
+
+h1 {
+  font-size: 2.5rem;
+}
+
+  /* Home.jsx */
+/* Title.jsx */
+.title {
+  padding: 6rem 4rem;
+
+}
+
+.title h1 {
+  width: 75%;
+}
+
+/* Language.jsx */
+.language {
+  color: var(--bg);
+  background: var(--primary);
+
+  padding: 1.25rem 4rem 2rem 4rem;
+}
+
+/* Cards.jsx */
+.cards {
+  padding: 1.5rem 4rem 1.5rem 4rem;
+}
+
+
+
+
+/* Header.jsx */
+header {
+
+  margin: 0rem 55px;
+}
+
+
+
+
+
+/* Lessons.jsx */
+/* Words */
+
+
+.q-2 {
+  margin-right: 4rem;
+  margin-left: 4rem;
+}
+
+.submit button{
+
+  margin: 3rem 4rem 5rem 4rem;
+}
 }
 
 
 /* Large Screen */
 @media screen and (min-width: 1024px) {
 
-  .nav button {
-    display: none;
-  }
+
+
+h1 {
+  font-size: 2.75rem;
+}
+
+  /* Home.jsx */
+/* Title.jsx */
+.title {
+  padding: 6rem 20rem;
+
+}
+.title h1 {
+  width: 75%;
+  line-height: 3rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+font-size: 1.5rem;
+}
+
+/* Language.jsx */
+.language {
+  color: var(--bg);
+  background: var(--primary);
+
+  padding: 1.25rem 20rem 2rem 20rem;
+}
+
+/* Cards.jsx */
+.cards {
+  padding: 1.5rem 20rem 1.5rem 20rem;
+}
+
+
+
+
+
+/* Header.jsx */
+header {
+
+  margin: 0rem 250px;
+}
+
+
+/* Lessons.jsx */
+/* Words */
+
+
+.q-2 {
+  margin-right: 20rem;
+  margin-left: 20rem;
+}
+
+.submit button{
+
+  margin: 3rem 20rem 5rem 20rem;
+}
 
 }

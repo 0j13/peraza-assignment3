@@ -4,14 +4,11 @@ import { useState } from "react";
 export default function Header() {
     const [isOpen, setIsOpen] = useState(false);
 
+
     return (
         <>
-            <header className='nav'>
-                <button type='button'>
-                    ☰
-                </button>
-
-                <div className='menu'>
+            <header>
+                <nav className='menu'>
                     <section className='header'>
                         <NavLink to="/" className='link'>Talkie</NavLink>
                         <NavLink to="/lesson" className='link'>Start Lessons</NavLink>
@@ -20,7 +17,7 @@ export default function Header() {
                     <section className='button'>
                         <NavLink to="/translator">Translator</NavLink>
                     </section>
-                </div>
+                </nav>     
             </header>
         </>
     );
