@@ -35,7 +35,6 @@ It's designed for anyone who wants to learn a language, but it mainly targets be
 <br>
 
 **Translator:**
-- Title2.jsx
 - Translation.jsx
 
 ## Wireframes
