@@ -1,4 +1,4 @@
-/* All / Mobile Screens*/
+/* All / Mobile Screens */
 :root {
   --white: #FEF0E5; 
   --grey-light: #2e2b2c;
@@ -370,6 +370,23 @@ footer a:hover {
 
 
 /* Progress.jsx */
+
+
+
+/* Translator.jsx */
+/* Title2 */
+.translation {
+  text-align: center;
+  padding: 3.5rem 2rem;
+}
+
+.translation h3 {
+  color: var(--secondary-light);
+}
+
+
+/* Translation.jsx */
+
 
 
 

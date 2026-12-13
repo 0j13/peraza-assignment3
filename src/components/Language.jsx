@@ -15,10 +15,10 @@ export default function Language() {
 
     return (
         <div className='language'>
-            <sectilon>
+            <section>
                 <h2>Choose a language</h2>
                 <p>Select a language to start learning</p>
-            </sectilon>
+            </section>
 
             <section className='grid'>
                 {languages.map((language) => (

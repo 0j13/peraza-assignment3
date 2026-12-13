@@ -3,7 +3,7 @@ import Title2 from "../components/Title2.jsx";
 import Translation from "../components/Translation.jsx";
 import Footer from "../components/Footer.jsx";
 
-export default function Translator() {
+export default function Lesson() {
     return (
         <>
             <Header />

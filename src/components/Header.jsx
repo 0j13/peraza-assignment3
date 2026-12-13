@@ -7,22 +7,20 @@ export default function Header() {
     return (
         <>
             <header className='nav'>
-                <button type='button' onClick={() => setIsOpen(!isOpen)} arial-explanded={isOpen} arial-label='Toggle menu'>
+                <button type='button'>
                     ☰
                 </button>
 
-                {isOpen && (
-                    <div class='menu'>
-                        <section className='header'>
-                            <NavLink to="/" className='link' onClick={() => setIsOpen(false)}>Talkie</NavLink>
-                            <NavLink to="/lesson" className='link' onClick={() => setIsOpen(false)}>Start Lessons</NavLink>
-                        </section>
+                <div className='menu'>
+                    <section className='header'>
+                        <NavLink to="/" className='link'>Talkie</NavLink>
+                        <NavLink to="/lesson" className='link'>Start Lessons</NavLink>
+                    </section>
 
-                        <section className='button'>
-                            <NavLink to="/translator" onClick={() => setIsOpen(false)}>Translator</NavLink>
-                        </section>
-                    </div>
-                )}
+                    <section className='button'>
+                        <NavLink to="/translator">Translator</NavLink>
+                    </section>
+                </div>
             </header>
         </>
     );
