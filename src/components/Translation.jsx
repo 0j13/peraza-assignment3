@@ -17,7 +17,6 @@ export default function Translation() {
                 async function translate() {
                     const url = `https://api.mymemory.translated.net/get?q=${text}&langpair=en|uk`;
 
-
                     try {
                         const response = await fetch(url);
 
@@ -27,7 +26,6 @@ export default function Translation() {
 
                     const data = await response.json();
                     const translatedText = data.responseData?.translatedText;
-                    // const translatedText = 
 
                     if (!translatedText) {
                         throw new Error('No translation found.');
@@ -43,43 +41,23 @@ export default function Translation() {
             translate();
         }, [english]);
 
-
-
-            // const url ='https://api.mymemory.translated.net/get?q='
-
             return (
                 <>
-                    <section>
+                    <section className='translation'>
                         <h1>Translator</h1>
                         <h3>Type in a word or phrase to get the translation</h3>
                     </section>
-                    <section className=''>
-                        <div>
-                            <label>English</label>
-                            <textarea id='english' value={english} rows={5}></textarea>
+                    <section className='translate'>
+                        <div className='english'>
+                            <label><h3>English</h3></label>
+                            <textarea id='english' value={english} onChange={(event) => setEnglish(event.target.value)} rows={5}></textarea>
                         </div>
 
-                        <div>
-                            <label>Ukrainian</label>
+                        <div className='ukrainian'>
+                            <label><h3>Ukrainian</h3></label>
                             <textarea id='ukrainian' value={ukrainian} rows={5}></textarea>
                         </div>
                     </section>
                 </>
             );
         }
-
-        // const url = 'https://api.mymemory.translated.net/get?'
-
-
-
-        // <div>
-        //     {/* Title */}
-        //     /* <section className='translation'>
-        //         <h1>Translator</h1>
-        //         <h3>Type in a word or phrase to get the translation</h3>
-        //     </section>
-        
-        //     <section className=''>
-        //         <textarea id='english' placeholder ='Translate from English to Ukranian' ></textarea>
-        //     </section> */
-        // </div>

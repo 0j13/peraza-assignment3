@@ -25,6 +25,7 @@
 body {
   margin: 0;
   padding: 0;
+  background-color: var();
 }
 
 h1 {
@@ -369,25 +370,47 @@ footer a:hover {
 }
 
 
-/* Progress.jsx */
-
-
-
 /* Translator.jsx */
-/* Title2 */
+/* Translation.jsx */
 .translation {
   text-align: center;
-  padding: 3.5rem 2rem;
+  padding: 3.5rem 2rem 1rem 2rem;
+  
+  background-color: var(--secondary);
 }
 
 .translation h3 {
   color: var(--secondary-light);
 }
 
+.translate {
+  padding: 2rem 2rem 4rem 2rem;
 
-/* Translation.jsx */
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+}
 
 
+label {
+  color: var(--primary)
+}
+
+textarea {
+  width: 20rem;
+  height: 10rem;
+
+  margin-bottom: 2rem;
+
+  font-size: 1rem;
+  padding: 1rem;
+  font: var(--sans);
+  color: var(--white);
+
+  background-color: var(--grey-light);
+  border-radius: 1rem;
+}
 
 
 /* Medium Screen */
