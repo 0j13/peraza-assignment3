@@ -1,6 +1,5 @@
-// Import NavLink and useState
+// Import NavLink 
 import { NavLink } from "react-router";
-import { useState } from "react";
 
 // Header component
 export default function Header() {

@@ -1,21 +1,23 @@
 # Project Name
 
-A short description of what your app does and who it is for.
+**Talkie** is a language learning app made for complete beginners. It starts from the basics and focuses on translation to help users learn. 
 
 ## Live Site
 
-https://yourdomain.com/my-app/
+https://www.rosabella3peraza.ca/peraza-assignment3/ 
 
 ## Features
 
-- Feature one
-- Feature two
+- Interactable levels with multiple questions to choose from.
+- Progress bar that moves up as questions are completed.
+- Immediate translation from English to the user's target language.
 
 ## Built With
 
 - React and Vite
 - React Router
-- Any other npm packages or APIs you used
+- [LinearProgress](https://v7.mui.com/joy-ui/api/linear-progress/) 
+- [MyMemory API](https://mymemory.translated.net/doc/spec.php)
 
 ## Running the Project
 

@@ -8,5 +8,6 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
-  
+  base: '/peraza-assignment3/',
+
 })

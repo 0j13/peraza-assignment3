@@ -58,7 +58,7 @@ export default function Translation() {
 
     // Translation request
     translate();
-}, [english]);
+    }, [english]);
 
     return (
         <>
